@@ -1,0 +1,84 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Set background color and text alignment */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #FFEB3B, #8B4513); /* Yellow to brown gradient */
+    color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Container for all content */
+.container {
+    width: 80%;
+    max-width: 1000px;
+    background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent background */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Section styling */
+section {
+    margin: 20px 0;
+}
+
+h1, h2 {
+    color: #FFD700; /* Gold color for headings */
+}
+
+p {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+/* Add some spacing between sections */
+section + section {
+    padding-top: 30px;
+}
+.scroll-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #8B4513;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: none;
+}
+
+.scroll-to-top:hover {
+    background-color: #FFD700;
+}
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Circular image */
+    margin-bottom: 20px; /* Add space below the image */
+    border: 4px solid #FFD700; /* Gold border around the image */
+}
+
+/* For responsive design, make sure the image is flexible */
+img {
+    max-width: 100%;
+    height: auto;
+}
+.about {
+    background-image: url('path-to-background-image.jpg');
+    background-size: cover; /* Make the background cover the entire section */
+    background-position: center; /* Center the image */
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
